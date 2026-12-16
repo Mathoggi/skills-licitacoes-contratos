@@ -8,6 +8,15 @@ Tribunal de Contas da União (TCU). *Licitações & Contratos: Orientações e J
 
 As páginas citadas nas skills são as páginas impressas do manual. O manual não está incluído neste repositório; ele é publicado pelo TCU em seu site.
 
+## Fontes oficiais para consulta
+
+As skills orientam o Claude a consultar e citar estas fontes em cada análise:
+
+- **Lei 14.133/2021, texto compilado no Planalto:** https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm. Referência para conferir a redação vigente dos artigos citados, que são destacados na resposta com o link.
+- **Portal Licitações e Contratos do TCU:** https://licitacoesecontratos.tcu.gov.br/. Suporte para novas consultas, como a versão atualizada do manual e a jurisprudência recente.
+
+Ao final de cada análise, a skill lista as fontes consultadas: artigos da Lei, páginas do manual e itens do portal do TCU.
+
 ## As três fases
 
 | Skill | Fase | O que cobre |

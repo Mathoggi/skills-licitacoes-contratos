@@ -9,6 +9,12 @@ Fonte: TCU, *Licitações & Contratos: Orientações e Jurisprudência do TCU*, 
 
 Skills irmãs: `selecao-e-contratacao-direta` (do aviso do edital à homologação, contratação direta, SRP, credenciamento) e `gestao-fiscalizacao-contratos` (da assinatura à extinção).
 
+## Fontes oficiais para consulta
+
+- **Lei 14.133/2021, texto compilado no Planalto:** https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm. Conferir ali a redação vigente de cada artigo citado antes de concluir, e destacar na resposta os dispositivos consultados, com o link.
+- **Portal Licitações e Contratos do TCU:** https://licitacoesecontratos.tcu.gov.br/. Usar como suporte para novas consultas (versão atualizada do manual, jurisprudência recente) quando o ponto não estiver nesta skill ou puder ter mudado desde a 5ª edição.
+- Ao final de cada análise, listar as fontes consultadas: artigos da Lei no Planalto, páginas do manual e itens do portal do TCU.
+
 ## Quando usar
 
 - O usuário pede para revisar ou montar DFD, ETP, mapa de riscos, TR, anteprojeto/projeto básico, pesquisa de preços, minuta de edital ou para checar se um processo "está pronto para publicar".

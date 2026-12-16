@@ -9,6 +9,12 @@ Fonte: TCU, *Licitações & Contratos: Orientações e Jurisprudência do TCU*, 
 
 Skills irmãs: `planejamento-contratacao` (onde nascem o modelo de gestão, os critérios de medição e a matriz de riscos) e `selecao-e-contratacao-direta` (licitação e contratação direta).
 
+## Fontes oficiais para consulta
+
+- **Lei 14.133/2021, texto compilado no Planalto:** https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm. Conferir ali a redação vigente de cada artigo citado antes de concluir, e destacar na resposta os dispositivos consultados, com o link.
+- **Portal Licitações e Contratos do TCU:** https://licitacoesecontratos.tcu.gov.br/. Usar como suporte para novas consultas (versão atualizada do manual, jurisprudência recente) quando o ponto não estiver nesta skill ou puder ter mudado desde a 5ª edição.
+- Ao final de cada análise, listar as fontes consultadas: artigos da Lei no Planalto, páginas do manual e itens do portal do TCU.
+
 ## Quando usar
 
 - O usuário pede para revisar minuta de contrato, termo aditivo, apostila, pedido de reequilíbrio, reajuste ou repactuação, prorrogação, designação de fiscais, atesto, pagamento, aplicação de multa ou extinção.
